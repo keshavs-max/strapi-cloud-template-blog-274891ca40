@@ -1,0 +1,45 @@
+{
+  "kind": "collectionType",
+  "collectionName": "products",
+  "info": {
+    "singularName": "product",
+    "pluralName": "products",
+    "displayName": "Product"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "product_name": {
+      "type": "string"
+    },
+    "price": {
+      "type": "decimal"
+    },
+    "manufacturing_date": {
+      "type": "date"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "model": {
+      "type": "string"
+    },
+    "power": {
+      "type": "integer"
+    },
+    "beam_angle": {
+      "type": "integer"
+    },
+    "dia": {
+      "type": "integer"
+    },
+    "cutout": {
+      "type": "integer"
+    },
+    "height": {
+      "type": "integer"
+    }
+  }
+}
